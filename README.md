@@ -18,6 +18,4 @@ At DraftKings I was the only on-site IT person for the New York office. I built 
 
 **Build:** TypeScript, Next.js, Python, PowerShell, Swift, SQLite, MCP, Claude Code
 
-**Run:** Okta, Google Workspace, Entra ID, Microsoft 365, Jamf, Intune, Slack
-
-Most of my recent work is in private repos. I'm moving the pieces I can share here.
+**Run:** Okta, Google Workspace, Iru, Slack, GitHub, NPM
